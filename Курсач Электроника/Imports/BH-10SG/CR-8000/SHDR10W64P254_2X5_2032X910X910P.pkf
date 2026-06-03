@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "SHDR10W64P254_2X5_2032X910X910P"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "SHDR10W64P254_2X5_2032X910X910P")
+        (spec "default")
+    )
+)

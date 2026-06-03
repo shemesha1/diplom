@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP BH-10SG
+D ic
+K
+F http://akizukidenshi.com/download/ds/useconn/BH-XXSG.pdf
+$ENDCMP
+#
+#End Doc Library

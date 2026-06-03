@@ -1,0 +1,5 @@
+{
+  "model_version": 15,
+  "state_dim": 10,
+  "action_limit": 0.8
+}

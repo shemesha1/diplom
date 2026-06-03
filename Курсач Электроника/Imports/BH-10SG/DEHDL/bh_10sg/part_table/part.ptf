@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'BH_10SG'
+CLASS = IO
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Useconn Electronics", "BH-10SG" (!) = "", "SHDR10W64P254_2X5_2032X910X910P", "Header, Shrouded - Straight PTH Box", "", "", "", "", "ic", "http://akizukidenshi.com/download/ds/useconn/BH-XXSG.pdf", "9.1 mm"
+END_PART
+
+END.

@@ -1,0 +1,18 @@
+.BH-10SG :1 ;ic
+SHDR10W64P254_2X5_2032X910X910P
+*STM J
+*NGS
+*PLB 1="1" 2="2" 3="3" 4="4" 5="5" 6="6" 7="7" 8="8" 9="9" 10="10"
+*MXP 10
+*DFN BH-10SG
+~!Manufacturer_Name (Useconn Electronics)
+~!Manufacturer_Part_Number (BH-10SG)
+~!Mouser Part Number (-)
+~!Mouser Price/Stock (-)
+~!Arrow Part Number (-)
+~!Arrow Price/Stock (-)
+~!Link Datasheet (http://akizukidenshi.com/download/ds/useconn/BH-XXSG.pdf)
+~!Height (9.1mm)
+~!3D_Model (BH-10SG)
+BH-10SG
+1.1!U 3.1!U 5.1!U 7.1!U 9.1!U 2.1!U 4.1!U 6.1!U 8.1!U 10.1!U 
